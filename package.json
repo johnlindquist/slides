@@ -1,0 +1,26 @@
+{
+  "name": "slides",
+  "module": "index.tsx",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run index.tsx"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/glob": "^8.1.0",
+    "@types/node": "^24.10.2",
+    "@types/react": "^19.2.7"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "glob": "^13.0.0",
+    "ink": "^6.5.1",
+    "ink-big-text": "^2.0.0",
+    "ink-gradient": "^3.0.0",
+    "ink-markdown": "^1.0.4",
+    "react": "^19.2.1"
+  }
+}
